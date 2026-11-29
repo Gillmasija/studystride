@@ -26,3 +26,4 @@ label { display:grid; gap:5px; font-weight:700; } input, select { width:100%; bo
 footer { padding:24px 0; color:var(--muted); border-top:1px solid var(--line); }
 @media (max-width:700px) { .grid { grid-template-columns:1fr; } .form-grid { grid-template-columns:1fr 1fr; } .form-grid label:first-child { grid-column:1/-1; } .topbar { padding:12px 0; align-items:flex-start; flex-direction:column; } }
 @media (max-width:420px) { .shell { width:min(100% - 24px,1040px); } .form-grid { grid-template-columns:1fr; } .form-grid label:first-child { grid-column:auto; } .session { align-items:flex-start; } }
+@media print { header, footer, .button, button, form { display:none !important; } body { background:#fff; } main { padding:0; } .card { box-shadow:none; break-inside:avoid; } .grid { grid-template-columns:repeat(3,1fr); } }
